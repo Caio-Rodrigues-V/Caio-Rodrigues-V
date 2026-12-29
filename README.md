@@ -51,7 +51,18 @@
 ## Stack Principal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,php,js,fastapi,flask,nodejs,postgres,mysql,selenium,git,github" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" height="48" />
+  <img src="https://skillicons.dev/icons?i=go" alt="Go" title="Go" height="48" />
+  <img src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" height="48" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" height="48" />
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" height="48" />
+  <img src="https://skillicons.dev/icons?i=flask" alt="Flask" title="Flask" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" height="48" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" height="48" />
+  <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" title="Selenium" height="48" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" height="48" />
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" height="48" />
 </div>
 
 <br />
