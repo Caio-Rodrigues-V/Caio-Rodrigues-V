@@ -24,7 +24,7 @@
 
 ## Foco: VoIP & Automação
 
-- **Telefonia VoIP & Discadores:** arquitetura de motores de discagem, controle de CPS e canais simultâneos, estratégias de fila e roteamento SIP.
+- **Telefonia VoIP & Discadores:** arquitetura de motores de discagem, controle de CPS e canais simultâneos, estratégias de fila, roteamento SIP e estudo contínuo em **Kamailio** (SIP Proxy, balanceamento de carga e NAT traversal).
 - **IA de Voz & Gatekeeper (AMD):** classificação em tempo real entre voz humana, caixa postal, URA e triagem automática com análise acústica e de fala.
 - **Operação Híbrida (Humano + IA):** orquestração entre operadores e agentes autônomos de voz com console de baixa latência e fallback automático.
 - **Automação, APIs & Integrações:** backends de alta performance em Python, Go e PHP, webhooks orientados a eventos, integração MCP e pipelines operacionais.
@@ -69,7 +69,7 @@
 
 | Área | Tecnologias |
 | --- | --- |
-| **VoIP & Voz** | SIP, Kamailio, WebRTC, roteamento de chamadas, AMD/Gatekeeper, TTS/ASR, agentes de voz |
+| **VoIP & Voz** | SIP, Kamailio (SIP Proxy / SBC), WebRTC, roteamento de chamadas, AMD/Gatekeeper, TTS/ASR, agentes de voz |
 | **Backend** | Python (FastAPI, Flask), Go, PHP, Node.js, REST APIs, Webhooks |
 | **Automação & Dados** | Playwright, Selenium, workers assíncronos, PostgreSQL, MySQL, SQLite |
 | **IA & Integrações** | Orquestração de agentes, MCP, análise acústica e transcrição em tempo real |
