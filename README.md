@@ -33,7 +33,7 @@
 
 ## Criador do Dialog
 
-> **Dialog** é uma plataforma proprietária de discagem VoIP e atendimento inteligente com IA, projetada para operar em alta concorrência com controle em tempo real. *(Código-fonte mantido em repositório privado.)*
+> **Dialog** é uma plataforma proprietária de discagem VoIP e atendimento inteligente com IA, projetada para operar em alta concorrência com controle em tempo real.
 
 ### Especificações & Arquitetura
 
