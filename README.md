@@ -2,7 +2,7 @@
 
 # Caio Vicente
 
-### Backend • IA Aplicada • Automação • TypeScript & Python
+### Backend • IA Aplicada • Automação • Python, Go & PHP
 
 <p>
   Construindo agentes autônomos de IA, APIs, automações em escala e sistemas web voltados para operação real.
@@ -25,16 +25,16 @@
 ## O que eu construo
 
 - **Agentes de IA & Orquestração:** arquiteturas multiagente, atendimento automatizado multicanal, fluxos com voz e integração com APIs e CRMs.
-- **Backend & APIs:** serviços em Python (FastAPI, Flask) e Node.js/TypeScript focados em regra de negócio, webhooks, mensageria e performance.
+- **Backend & APIs:** serviços em Python (FastAPI, Flask), Go, PHP e Node.js focados em regra de negócio, webhooks, mensageria e performance.
 - **Automação & Extração de Dados:** bots, scrapers e pipelines de enriquecimento com Playwright e Selenium.
-- **Interfaces & Dashboards:** painéis operacionais e aplicações web modernas em TypeScript, Next.js e React.
+- **Interfaces & Dashboards:** painéis operacionais e aplicações web modernas em JavaScript, Next.js e React.
 
 ---
 
 ## Stack Principal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,nextjs,postgres,mysql,selenium,git,github" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=python,go,php,js,fastapi,flask,nodejs,postgres,mysql,selenium,git,github" alt="Stack" />
 </div>
 
 <br />
@@ -42,8 +42,8 @@
 | Área | Tecnologias |
 | --- | --- |
 | **IA & Agentes** | Orquestração multiagente, LLMs, assistentes de voz e automação de atendimento |
-| **Backend** | Python, FastAPI, Flask, Node.js, TypeScript, REST APIs, WebRTC |
-| **Frontend** | TypeScript, JavaScript, Next.js, React, Tailwind CSS |
+| **Backend** | Python, FastAPI, Flask, Go, PHP, Node.js, REST APIs, WebRTC |
+| **Frontend** | JavaScript, Next.js, React, Tailwind CSS |
 | **Automação & Dados** | Playwright, Selenium, Scrapy, PostgreSQL, MySQL, SQLite |
 | **Infra & Ferramentas** | Git, GitHub Actions, proxies reversos, deploy e observabilidade |
 
@@ -61,7 +61,7 @@
     <td width="50%">
       <h3><a href="https://github.com/Caio-Rodrigues-V/reinos-de-aurora">Reinos de Aurora</a></h3>
       <p>RPG idle para navegador inspirado em MMORPGs clássicos de anime, com arquitetura desacoplada entre engine de jogo e interface.</p>
-      <p><code>TypeScript</code> <code>Vite</code> <code>Game Architecture</code></p>
+      <p><code>Vite</code> <code>Web</code> <code>Game Architecture</code></p>
     </td>
   </tr>
   <tr>
