@@ -2,10 +2,10 @@
 
 # Caio Vicente
 
-### Backend • IA Aplicada • Automação • Python, Go & PHP
+### Criador do Dialog • VoIP • Telefonia & Discagem • IA de Voz & Automação
 
 <p>
-  Construindo agentes autônomos de IA, APIs, automações em escala e sistemas web voltados para operação real.
+  Especialista em sistemas VoIP, agentes autônomos de voz com IA, motores de discagem e automações em escala para operações reais.
 </p>
 
 <p>
@@ -22,12 +22,29 @@
 
 ---
 
-## O que eu construo
+## Foco: VoIP & Automação
 
-- **Agentes de IA & Orquestração:** arquiteturas multiagente, atendimento automatizado multicanal, fluxos com voz e integração com APIs e CRMs.
-- **Backend & APIs:** serviços em Python (FastAPI, Flask), Go, PHP e Node.js focados em regra de negócio, webhooks, mensageria e performance.
-- **Automação & Extração de Dados:** bots, scrapers e pipelines de enriquecimento com Playwright e Selenium.
-- **Interfaces & Dashboards:** painéis operacionais e aplicações web modernas em JavaScript, Next.js e React.
+- **Telefonia VoIP & Discadores:** arquitetura de motores de discagem, controle de CPS e canais simultâneos, estratégias de fila e roteamento SIP.
+- **IA de Voz & Gatekeeper (AMD):** classificação em tempo real entre voz humana, caixa postal, URA e triagem automática com análise acústica e de fala.
+- **Operação Híbrida (Humano + IA):** orquestração entre operadores e agentes autônomos de voz com console de baixa latência e fallback automático.
+- **Automação, APIs & Integrações:** backends de alta performance em Python, Go e PHP, webhooks orientados a eventos, integração MCP e pipelines operacionais.
+
+---
+
+## Criador do Dialog
+
+> **Dialog** é uma plataforma proprietária de discagem VoIP e atendimento inteligente com IA, projetada para operar em alta concorrência com controle em tempo real. *(Código-fonte mantido em repositório privado.)*
+
+### Especificações & Arquitetura
+
+| Módulo | Capacidades |
+| --- | --- |
+| **Porteiro Inteligente (AI Gatekeeper)** | Filtragem de chamadas em tempo real antes do atendimento: detecção de voz humana, caixa postal, URA, silêncio digital e resposta automática a triagens de smartphone, com calibração dinâmica sem restart e mensagens de transição via TTS/áudio. |
+| **Modo Híbrido & Console** | Roteamento com prioridade humana e fallback automático para agentes de voz quando não há operador livre, com sinalização em baixa latência (~500 ms), alertas sonoros/visuais e trilha de auditoria. |
+| **Motor de Discagem** | Estratégias configuráveis em modo Padrão, Horizontal e Vertical, controle de concorrência por canais simultâneos e limite de CPS, janelas operacionais, proteção contra discagem duplicada por titular e regras de rediscagem/reciclagem. |
+| **Qualidade & Analytics** | Coleta de assinatura acústica nos primeiros segundos da chamada, telemetria de latência/rede/fala, resumo automático de atendimentos, rotulagem para calibração e análise de acurácia e vazamento. |
+| **Tabulações & Regras de Negócio** | Catálogo dinâmico e perfis compartilhados entre campanhas, importação em lote e gatilhos de parada ou bloqueio por resultado. |
+| **API, Webhooks & MCP** | API com chaves por escopo e controle de concorrência, webhooks orientados a eventos de chamada e integração nativa via MCP para consulta e curadoria assistida por IA. |
 
 ---
 
@@ -41,44 +58,10 @@
 
 | Área | Tecnologias |
 | --- | --- |
-| **IA & Agentes** | Orquestração multiagente, LLMs, assistentes de voz e automação de atendimento |
-| **Backend** | Python, FastAPI, Flask, Go, PHP, Node.js, REST APIs, WebRTC |
-| **Frontend** | JavaScript, Next.js, React, Tailwind CSS |
-| **Automação & Dados** | Playwright, Selenium, Scrapy, PostgreSQL, MySQL, SQLite |
-| **Infra & Ferramentas** | Git, GitHub Actions, proxies reversos, deploy e observabilidade |
-
----
-
-## Projetos Públicos em Destaque
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Caio-Rodrigues-V/discord">Discord Clan</a></h3>
-      <p>Plataforma web auto-hospedada inspirada no Discord, com canais de texto persistentes, chamadas de voz de baixa latência (WebRTC) e compartilhamento de tela.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>WebRTC</code> <code>JavaScript</code></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/Caio-Rodrigues-V/reinos-de-aurora">Reinos de Aurora</a></h3>
-      <p>RPG idle para navegador inspirado em MMORPGs clássicos de anime, com arquitetura desacoplada entre engine de jogo e interface.</p>
-      <p><code>Vite</code> <code>Web</code> <code>Game Architecture</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Caio-Rodrigues-V/busy-hopper">Busy Hopper</a></h3>
-      <p>Sistema de orquestração hierárquica de agentes de IA com delegação em árvore e controle de ferramentas baseado no princípio do menor privilégio.</p>
-      <p><code>Python</code> <code>AI Agents</code> <code>Orchestration</code></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/Caio-Rodrigues-V/buzzcopy_v2">Social Monitor</a></h3>
-      <p>API em Flask para monitoramento e análise de sentimento de perfis e conteúdos no YouTube.</p>
-      <p><code>Python</code> <code>Flask</code> <code>NLP</code> <code>API</code></p>
-    </td>
-  </tr>
-</table>
-
-> *Outros projetos de produção — incluindo agentes de atendimento, sistemas de discagem/voz, CRMs e pipelines internos — são mantidos em repositórios privados.*
+| **VoIP & Voz** | SIP, Kamailio, WebRTC, roteamento de chamadas, AMD/Gatekeeper, TTS/ASR, agentes de voz |
+| **Backend** | Python (FastAPI, Flask), Go, PHP, Node.js, REST APIs, Webhooks |
+| **Automação & Dados** | Playwright, Selenium, workers assíncronos, PostgreSQL, MySQL, SQLite |
+| **IA & Integrações** | Orquestração de agentes, MCP, análise acústica e transcrição em tempo real |
 
 ---
 
