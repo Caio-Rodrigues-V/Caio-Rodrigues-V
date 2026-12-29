@@ -1,19 +1,11 @@
 <div align="center">
 
-# Caio Vicente | Caio Rodrigues
+# Caio Vicente
 
-### Backend • Automacao • IA • Bots • Python • Java
-
-<p>
-  Desenvolvedor em evolucao, criando automacoes, bots, dashboards e sistemas com IA que resolvem problemas reais.
-</p>
+### Backend • IA Aplicada • Automação • TypeScript & Python
 
 <p>
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=F97316" alt="Java" />
-  <img src="https://img.shields.io/badge/IA-111827?style=for-the-badge&logo=openai&logoColor=10A37F" alt="IA" />
-  <img src="https://img.shields.io/badge/Automacao-111827?style=for-the-badge&logo=selenium&logoColor=43B02A" alt="Automacao" />
-  <img src="https://img.shields.io/badge/APIs-111827?style=for-the-badge&logo=fastapi&logoColor=00C7B7" alt="APIs" />
+  Construindo agentes autônomos de IA, APIs, automações em escala e sistemas web voltados para operação real.
 </p>
 
 <p>
@@ -23,56 +15,70 @@
   <a href="https://github.com/Caio-Rodrigues-V">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Caio-Rodrigues-V&style=flat-square&color=blue" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Caio-Rodrigues-V&style=flat-square&color=111827" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-## Sobre mim
+## O que eu construo
 
-```python
-class CaioVicente:
-    foco = "Backend, automacao, bots e IA aplicada"
-    construindo = ["agentes de IA", "discadores", "dashboards", "bots", "integracoes"]
-    estudando = ["Python", "Java", "Selenium", "APIs", "Banco de Dados"]
-    filosofia = "Um commit por vez. Melhor hoje do que ontem."
-```
-
-- Desenvolvedor em formacao, focado em pratica e projetos reais.
-- Curto transformar tarefa repetitiva em sistema, bot ou automacao.
-- Estou desenvolvendo projetos com IA, atendimento automatizado, discagem, dashboards e integracoes.
-- Gosto de aprender construindo: erro, ajusto, testo e subo melhor.
+- **Agentes de IA & Orquestração:** arquiteturas multiagente, atendimento automatizado multicanal, fluxos com voz e integração com APIs e CRMs.
+- **Backend & APIs:** serviços em Python (FastAPI, Flask) e Node.js/TypeScript focados em regra de negócio, webhooks, mensageria e performance.
+- **Automação & Extração de Dados:** bots, scrapers e pipelines de enriquecimento com Playwright e Selenium.
+- **Interfaces & Dashboards:** painéis operacionais e aplicações web modernas em TypeScript, Next.js e React.
 
 ---
 
-## Stack principal
+## Stack Principal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,selenium,git,github,vscode,html,css,js,mysql,postgres,flask" alt="Stacks" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,nextjs,postgres,mysql,selenium,git,github" alt="Stack" />
 </div>
 
 <br />
 
-| Area | Tecnologias e foco |
+| Área | Tecnologias |
 | --- | --- |
-| IA aplicada | Agentes, automacoes inteligentes, atendimento e fluxos com voz |
-| Linguagens | Python, Java, JavaScript |
-| Automacao | Selenium, bots, scripts e integracoes |
-| Backend | APIs, Flask, regras de negocio e dashboards |
-| Dados | SQL, MySQL, PostgreSQL |
-| Ferramentas | Git, GitHub, VS Code |
+| **IA & Agentes** | Orquestração multiagente, LLMs, assistentes de voz e automação de atendimento |
+| **Backend** | Python, FastAPI, Flask, Node.js, TypeScript, REST APIs, WebRTC |
+| **Frontend** | TypeScript, JavaScript, Next.js, React, Tailwind CSS |
+| **Automação & Dados** | Playwright, Selenium, Scrapy, PostgreSQL, MySQL, SQLite |
+| **Infra & Ferramentas** | Git, GitHub Actions, proxies reversos, deploy e observabilidade |
 
 ---
 
-## Resumo do GitHub
+## Projetos Públicos em Destaque
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Contribuicoes-840%2B-238636?style=for-the-badge&logo=github" alt="Contribuicoes" />
-  <img src="https://img.shields.io/badge/Repositorios-30%2B-58A6FF?style=for-the-badge&logo=github" alt="Repositorios" />
-  <img src="https://img.shields.io/badge/Foco-IA%20%2B%20Automacao-F97316?style=for-the-badge" alt="Foco" />
-</div>
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/Caio-Rodrigues-V/discord">Discord Clan</a></h3>
+      <p>Plataforma web auto-hospedada inspirada no Discord, com canais de texto persistentes, chamadas de voz de baixa latência (WebRTC) e compartilhamento de tela.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>WebRTC</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Caio-Rodrigues-V/reinos-de-aurora">Reinos de Aurora</a></h3>
+      <p>RPG idle para navegador inspirado em MMORPGs clássicos de anime, com arquitetura desacoplada entre engine de jogo e interface.</p>
+      <p><code>TypeScript</code> <code>Vite</code> <code>Game Architecture</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/Caio-Rodrigues-V/busy-hopper">Busy Hopper</a></h3>
+      <p>Sistema de orquestração hierárquica de agentes de IA com delegação em árvore e controle de ferramentas baseado no princípio do menor privilégio.</p>
+      <p><code>Python</code> <code>AI Agents</code> <code>Orchestration</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Caio-Rodrigues-V/buzzcopy_v2">Social Monitor</a></h3>
+      <p>API em Flask para monitoramento e análise de sentimento de perfis e conteúdos no YouTube.</p>
+      <p><code>Python</code> <code>Flask</code> <code>NLP</code> <code>API</code></p>
+    </td>
+  </tr>
+</table>
+
+> *Outros projetos de produção — incluindo agentes de atendimento, sistemas de discagem/voz, CRMs e pipelines internos — são mantidos em repositórios privados.*
 
 ---
 
@@ -91,67 +97,3 @@ class CaioVicente:
 
 <sub>Atualizado automaticamente em 09/11/2026 19:52 UTC, analisando 43 repositorios publicos.</sub>
 <!-- LANG_METRICS_END -->
-
----
-
-## IA e automacoes em desenvolvimento
-
-| Projeto | O que estou construindo | Foco |
-| --- | --- | --- |
-| [AGENT-ia-](https://github.com/Caio-Rodrigues-V/AGENT-ia-) | Experimentos com agentes de IA para automatizar tarefas e fluxos. | `IA` `Python` `Automacao` |
-| [CallCenterIA-DDM](https://github.com/Caio-Rodrigues-V/CallCenterIA-DDM) | Call center com IA, discagem, atendimento e operacao DDM. | `IA` `Voz` `Backend` |
-| [vapi](https://github.com/Caio-Rodrigues-V/vapi) | Integracoes com chamadas, assistentes de voz e atendimento automatizado. | `Vapi` `APIs` `Voz` |
-| [ddm-disparador](https://github.com/Caio-Rodrigues-V/ddm-disparador) | Disparador automatizado para campanhas e fluxos DDM. | `Python` `Automacao` `Campanhas` |
-| [dashboard](https://github.com/Caio-Rodrigues-V/dashboard) | Painel para dados, resultados e rotina operacional. | `Dashboard` `Dados` `Backend` |
-
----
-
-## Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>CallCenterIA-DDM</h3>
-      <p>Sistema de call center com IA, discagem e operacao DDM.</p>
-      <p><code>IA</code> <code>Voz</code> <code>Backend</code> <code>Automacao</code></p>
-      <a href="https://github.com/Caio-Rodrigues-V/CallCenterIA-DDM">Ver repositorio</a>
-    </td>
-    <td width="50%">
-      <h3>vapi</h3>
-      <p>Integracoes com assistentes de voz, chamadas e atendimento automatizado.</p>
-      <p><code>Vapi</code> <code>APIs</code> <code>Voz</code></p>
-      <a href="https://github.com/Caio-Rodrigues-V/vapi">Ver repositorio</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>AGENT-ia-</h3>
-      <p>Projeto de estudos e testes com agentes de IA aplicados a automacoes.</p>
-      <p><code>IA</code> <code>Python</code> <code>Automacao</code></p>
-      <a href="https://github.com/Caio-Rodrigues-V/AGENT-ia-">Ver repositorio</a>
-    </td>
-    <td width="50%">
-      <h3>ddm-disparador</h3>
-      <p>Automacao para disparos, campanhas e operacao DDM.</p>
-      <p><code>Python</code> <code>Campanhas</code> <code>Automacao</code></p>
-      <a href="https://github.com/Caio-Rodrigues-V/ddm-disparador">Ver repositorio</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## Em progresso agora
-
-- IA aplicada a atendimento, voz e automacao.
-- Bots e ferramentas para tarefas reais.
-- Dashboards para acompanhar operacoes e resultados.
-- Backend, banco de dados e integracoes.
-
----
-
-<div align="center">
-  <strong>"Codigo bom e codigo que resolve."</strong>
-  <br />
-  <sub>Perfil em constante evolucao.</sub>
-</div>
